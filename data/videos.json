@@ -1,79 +1,79 @@
 {
-  "updatedAt": "2026-12-12T22:55:21.809Z",
+  "updatedAt": "2026-12-13T22:35:56.441Z",
   "videos": [
     {
-      "videoId": "PLycev4NqTc",
-      "title": "Why you should be using these 8 AI plugins today #ai #tips #productivity",
-      "channelTitle": "Will Francis",
-      "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
-      "publishedAt": "2026-12-12T22:09:44Z",
-      "description": "Enhance your content creation with 8 essential plugins for ChatGPT and Claude. Learn how to streamline your digital workflow.",
-      "thumbnail": "https://i.ytimg.com/vi/PLycev4NqTc/hqdefault.jpg",
+      "videoId": "mJpJxwIRzlw",
+      "title": "Realistic 2027 goal setting (and why it&#39;s starting now)",
+      "channelTitle": "Kristianna",
+      "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
+      "publishedAt": "2026-12-13T21:14:54Z",
+      "description": "Hey, I'm Kristianna I make chatty lifestyle videos about life in my 30s, books, beauty, hair, Philly, and whatever else I'm into at ...",
+      "thumbnail": "https://i.ytimg.com/vi/mJpJxwIRzlw/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 176,
-      "viewCount": 346,
-      "viewCountDisplay": "346",
-      "subscriberCountDisplay": "41.9K"
+      "durationSeconds": 2041,
+      "viewCount": 2,
+      "viewCountDisplay": "2",
+      "subscriberCountDisplay": "11.2K"
     },
     {
-      "videoId": "e_WtOGC-6KU",
-      "title": "Rayon Needham is live! Personal development and transformation #personaldevelopment #transformation",
-      "channelTitle": "Rayon Needham ",
-      "channelId": "UC-LHb43o6y9bLqjZ6qYSQjw",
-      "publishedAt": "2026-12-12T18:03:53Z",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/e_WtOGC-6KU/hqdefault.jpg",
+      "videoId": "IQwLfWyTxPc",
+      "title": "Goal Setting Sucks. Here&#39;s Why Yours Keep Failing",
+      "channelTitle": "MorningCoach",
+      "channelId": "UCBieDycFNxFmCGVWwwdCexw",
+      "publishedAt": "2026-12-13T20:44:55Z",
+      "description": "Goal setting sucks. You never thought you'd hear that from MorningCoach®. Every year people set the same goals, and decades ...",
+      "thumbnail": "https://i.ytimg.com/vi/IQwLfWyTxPc/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 1896,
-      "viewCount": 474,
-      "viewCountDisplay": "474",
-      "subscriberCountDisplay": "1.5K"
+      "durationSeconds": 381,
+      "viewCount": 12,
+      "viewCountDisplay": "12",
+      "subscriberCountDisplay": "30.6K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "e_WtOGC-6KU",
-        "title": "Rayon Needham is live! Personal development and transformation #personaldevelopment #transformation",
-        "channelTitle": "Rayon Needham ",
-        "channelId": "UC-LHb43o6y9bLqjZ6qYSQjw",
-        "publishedAt": "2026-12-12T18:03:53Z",
-        "description": "",
-        "thumbnail": "https://i.ytimg.com/vi/e_WtOGC-6KU/hqdefault.jpg",
+        "videoId": "IQwLfWyTxPc",
+        "title": "Goal Setting Sucks. Here&#39;s Why Yours Keep Failing",
+        "channelTitle": "MorningCoach",
+        "channelId": "UCBieDycFNxFmCGVWwwdCexw",
+        "publishedAt": "2026-12-13T20:44:55Z",
+        "description": "Goal setting sucks. You never thought you'd hear that from MorningCoach®. Every year people set the same goals, and decades ...",
+        "thumbnail": "https://i.ytimg.com/vi/IQwLfWyTxPc/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 1896,
-        "viewCount": 474,
-        "viewCountDisplay": "474",
-        "subscriberCountDisplay": "1.5K"
+        "durationSeconds": 381,
+        "viewCount": 12,
+        "viewCountDisplay": "12",
+        "subscriberCountDisplay": "30.6K"
       },
       {
-        "videoId": "PLycev4NqTc",
-        "title": "Why you should be using these 8 AI plugins today #ai #tips #productivity",
-        "channelTitle": "Will Francis",
-        "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
-        "publishedAt": "2026-12-12T22:09:44Z",
-        "description": "Enhance your content creation with 8 essential plugins for ChatGPT and Claude. Learn how to streamline your digital workflow.",
-        "thumbnail": "https://i.ytimg.com/vi/PLycev4NqTc/hqdefault.jpg",
+        "videoId": "mJpJxwIRzlw",
+        "title": "Realistic 2027 goal setting (and why it&#39;s starting now)",
+        "channelTitle": "Kristianna",
+        "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
+        "publishedAt": "2026-12-13T21:14:54Z",
+        "description": "Hey, I'm Kristianna I make chatty lifestyle videos about life in my 30s, books, beauty, hair, Philly, and whatever else I'm into at ...",
+        "thumbnail": "https://i.ytimg.com/vi/mJpJxwIRzlw/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 176,
-        "viewCount": 346,
-        "viewCountDisplay": "346",
-        "subscriberCountDisplay": "41.9K"
+        "durationSeconds": 2041,
+        "viewCount": 2,
+        "viewCountDisplay": "2",
+        "subscriberCountDisplay": "11.2K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
-        "channelTitle": "Will Francis",
-        "subscriberCount": 41900,
-        "subscriberCountDisplay": "41.9K",
+        "channelId": "UCBieDycFNxFmCGVWwwdCexw",
+        "channelTitle": "MorningCoach",
+        "subscriberCount": 30600,
+        "subscriberCountDisplay": "30.6K",
         "videosInFeed": 1
       },
       {
-        "channelId": "UC-LHb43o6y9bLqjZ6qYSQjw",
-        "channelTitle": "Rayon Needham ",
-        "subscriberCount": 1510,
-        "subscriberCountDisplay": "1.5K",
+        "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
+        "channelTitle": "Kristianna",
+        "subscriberCount": 11200,
+        "subscriberCountDisplay": "11.2K",
         "videosInFeed": 1
       }
     ]
