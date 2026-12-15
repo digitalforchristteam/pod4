@@ -1,79 +1,44 @@
 {
-  "updatedAt": "2026-12-13T22:35:56.441Z",
+  "updatedAt": "2026-12-15T03:12:42.366Z",
   "videos": [
     {
-      "videoId": "mJpJxwIRzlw",
-      "title": "Realistic 2027 goal setting (and why it&#39;s starting now)",
-      "channelTitle": "Kristianna",
-      "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
-      "publishedAt": "2026-12-13T21:14:54Z",
-      "description": "Hey, I'm Kristianna I make chatty lifestyle videos about life in my 30s, books, beauty, hair, Philly, and whatever else I'm into at ...",
-      "thumbnail": "https://i.ytimg.com/vi/mJpJxwIRzlw/hqdefault.jpg",
+      "videoId": "1-BtCwtPdNs",
+      "title": "Goal Setting | Dec 12",
+      "channelTitle": "Ray Reynolds",
+      "channelId": "UCIth84TpZh622YmO-AGxCNg",
+      "publishedAt": "2026-12-15T01:06:42Z",
+      "description": "Click here for more info: https://linktr.ee/rrfslive Contact us: (800) 480-0090.",
+      "thumbnail": "https://i.ytimg.com/vi/1-BtCwtPdNs/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 2041,
-      "viewCount": 2,
-      "viewCountDisplay": "2",
-      "subscriberCountDisplay": "11.2K"
-    },
-    {
-      "videoId": "IQwLfWyTxPc",
-      "title": "Goal Setting Sucks. Here&#39;s Why Yours Keep Failing",
-      "channelTitle": "MorningCoach",
-      "channelId": "UCBieDycFNxFmCGVWwwdCexw",
-      "publishedAt": "2026-12-13T20:44:55Z",
-      "description": "Goal setting sucks. You never thought you'd hear that from MorningCoach®. Every year people set the same goals, and decades ...",
-      "thumbnail": "https://i.ytimg.com/vi/IQwLfWyTxPc/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "durationSeconds": 381,
-      "viewCount": 12,
-      "viewCountDisplay": "12",
-      "subscriberCountDisplay": "30.6K"
+      "durationSeconds": 6200,
+      "viewCount": 2647,
+      "viewCountDisplay": "2.6K",
+      "subscriberCountDisplay": "7.1K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "IQwLfWyTxPc",
-        "title": "Goal Setting Sucks. Here&#39;s Why Yours Keep Failing",
-        "channelTitle": "MorningCoach",
-        "channelId": "UCBieDycFNxFmCGVWwwdCexw",
-        "publishedAt": "2026-12-13T20:44:55Z",
-        "description": "Goal setting sucks. You never thought you'd hear that from MorningCoach®. Every year people set the same goals, and decades ...",
-        "thumbnail": "https://i.ytimg.com/vi/IQwLfWyTxPc/hqdefault.jpg",
+        "videoId": "1-BtCwtPdNs",
+        "title": "Goal Setting | Dec 12",
+        "channelTitle": "Ray Reynolds",
+        "channelId": "UCIth84TpZh622YmO-AGxCNg",
+        "publishedAt": "2026-12-15T01:06:42Z",
+        "description": "Click here for more info: https://linktr.ee/rrfslive Contact us: (800) 480-0090.",
+        "thumbnail": "https://i.ytimg.com/vi/1-BtCwtPdNs/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 381,
-        "viewCount": 12,
-        "viewCountDisplay": "12",
-        "subscriberCountDisplay": "30.6K"
-      },
-      {
-        "videoId": "mJpJxwIRzlw",
-        "title": "Realistic 2027 goal setting (and why it&#39;s starting now)",
-        "channelTitle": "Kristianna",
-        "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
-        "publishedAt": "2026-12-13T21:14:54Z",
-        "description": "Hey, I'm Kristianna I make chatty lifestyle videos about life in my 30s, books, beauty, hair, Philly, and whatever else I'm into at ...",
-        "thumbnail": "https://i.ytimg.com/vi/mJpJxwIRzlw/hqdefault.jpg",
-        "liveBroadcastContent": "none",
-        "durationSeconds": 2041,
-        "viewCount": 2,
-        "viewCountDisplay": "2",
-        "subscriberCountDisplay": "11.2K"
+        "durationSeconds": 6200,
+        "viewCount": 2647,
+        "viewCountDisplay": "2.6K",
+        "subscriberCountDisplay": "7.1K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UCBieDycFNxFmCGVWwwdCexw",
-        "channelTitle": "MorningCoach",
-        "subscriberCount": 30600,
-        "subscriberCountDisplay": "30.6K",
-        "videosInFeed": 1
-      },
-      {
-        "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
-        "channelTitle": "Kristianna",
-        "subscriberCount": 11200,
-        "subscriberCountDisplay": "11.2K",
+        "channelId": "UCIth84TpZh622YmO-AGxCNg",
+        "channelTitle": "Ray Reynolds",
+        "subscriberCount": 7060,
+        "subscriberCountDisplay": "7.1K",
         "videosInFeed": 1
       }
     ]
