@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-24T13:09:37.757Z",
+  "updatedAt": "2026-12-25T12:58:57.048Z",
   "episodes": [
+    {
+      "show": "Habits and Hustle",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ba/d2/09/bad209e9-7b0d-66b8-14fe-207a69d9397b/mza_12651442554869510823.jpeg/600x600bb.jpg",
+      "title": "Episode 616: Lisa Nichols: How to Make Sure No One Forgets You",
+      "link": "https://d3829676-9c61-43e0-95e2-58f73a231ebb.libsyn.com/episode-616-lisa-nichols-how-to-make-sure-no-one-forgets-you",
+      "audioUrl": "https://traffic.libsyn.com/secure/d3829676-9c61-43e0-95e2-58f73a231ebb/HabitsHustle_-_Lisa_Nichols_short.mp3?dest-id=5495160",
+      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "description": "We've all been told to share our story. But most of us either think our story doesn't matter, or we tell it in a way that never lands. We give people the facts and the details, and then wonder why nobody remembers what we said.\n We dive into this in Habits & Hustle with Lisa Nichols, New York Times ",
+      "duration": "14:06"
+    },
+    {
+      "show": "Self Improvement Daily",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d0/5c/3e/d05c3e9c-e9a2-69fc-fe68-c3a5f82a71b5/mza_2923601034777639366.jpg/600x600bb.jpg",
+      "title": "The Greatest Gift Of All Is The Spirit Of Christmas",
+      "link": "https://podcasters.spotify.com/pod/show/self-improvement-daily/episodes/The-Greatest-Gift-Of-All-Is-The-Spirit-Of-Christmas-e3v0eie",
+      "audioUrl": "https://anchor.fm/s/471bee4/podcast/play/132184078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F440481673-44100-2-9a77e5cc5d2b8.m4a",
+      "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "description": "The reason Christmas is celebrated with gift giving is because it marks the moment the greatest gift was ever given - the birth of our savior.\nWas this helpful? If so then you need to check out the 7 Fundamentals Of Self Improvement which features short summaries of the most popular and impactful ep",
+      "duration": "00:03:08"
+    },
+    {
+      "show": "The Mindset Mentor",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/3f/5a/c53f5af0-c80f-33d2-d6d9-4b06ce6ef201/mza_13907836517287185196.jpg/600x600bb.jpg",
+      "title": "How Childhood Moments Installed Your Biggest Fears",
+      "link": "https://www.siriusxm.com",
+      "audioUrl": "https://mgln.ai/e/2/stitcher.simplecastaudio.com/9299aa39-5f7c-4acf-bc53-4fd18b421982/episodes/183556c7-1159-4da4-a2ea-7f0839ec1799/audio/128/default.mp3?aid=rss_feed&awCollectionId=9299aa39-5f7c-4acf-bc53-4fd18b421982&awEpisodeId=183556c7-1159-4da4-a2ea-7f0839ec1799&feed=rpKQEwel",
+      "pubDate": "Fri, 25 Dec 2026 08:00:00 +0000",
+      "description": "My 30-Day Action Challenge starts January 1st, with live coaching and $15,000 in prizes. \n \nJoin before doors close on December 31st: https://action2027.com\n \nThe Mindset Mentor™ podcast is designed for anyone desiring motivation, direction, and focus in life.  \n \nPast guests of The Mindset Mentor i",
+      "duration": "00:17:37"
+    },
+    {
+      "show": "High Performance Mindset | Learn from World-Class Leaders, Consultants, Athletes & Coaches about Mindset",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/c8/1b/9dc81bf6-c958-a503-642e-950a2d6085e6/mza_2206550083010762291.png/600x600bb.jpg",
+      "title": "806: Choose Presence Over Perfection This Holiday Season",
+      "link": "https://thehighperformancemindset.com/806-choose-presence-over-perfection-this-holiday-season",
+      "audioUrl": "https://traffic.libsyn.com/secure/cindrakamphoff/806.mp3?dest-id=285922",
+      "pubDate": "Thu, 24 Dec 2026 19:13:00 +0000",
+      "description": "The holidays can bring joy and meaningful connections, along with stress, unrealistic expectations, and pressure to make everything perfect.\n In this episode, Dr. Cindra Kamphoff shares three practical strategies to let go of perfectionism, quiet your inner critic, and be more present during the hol",
+      "duration": "05:28"
+    },
+    {
+      "show": "Motivation Mindset Podcast",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/b7/f4/e9b7f47e-d60a-eb91-cda7-c176e38d6f99/mza_4491201015480335274.jpg/600x600bb.jpg",
+      "title": "Michelle Obama’s Life-Changing Advice: Unlock Your True Potential",
+      "link": "https://www.spreaker.com/episode/michelle-obama-s-life-changing-advice-unlock-your-true-potential--67431323",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/67431323/00011.mp3",
+      "pubDate": "Thu, 24 Dec 2026 16:00:02 +0000",
+      "description": "Motivation Focus Welcome to Motivation Focus, the podcast where every episode is a step closer to unlocking the power of motivation, resilience, and success. Here, we dive into the essentials of building a strong mindset, nurturing personal growth, and harnessing the power of transformation to achie",
+      "duration": "626"
+    },
     {
       "show": "Habit Stacking Mom | Routines, Consistency, Planning, Overwhelm, Organization, Declutter, Healthy Habits, Balance, Goals, SAH",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/16/44/a3/1644a399-7bc8-2737-f5df-1e995f70a78e/mza_13751318028785531563.jpg/600x600bb.jpg",
@@ -32,16 +82,6 @@
       "duration": "4086"
     },
     {
-      "show": "A Changed Mind | Mindset That Matters",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c0/4a/9d/c04a9dd1-eeda-2e35-1aac-34461f738ea7/mza_17966210569365645826.jpeg/600x600bb.jpg",
-      "title": "307 The 6 Laws That GOVERN All Reality",
-      "link": "https://davidbayer.com/podcast/episode-307/",
-      "audioUrl": "https://episodes.captivate.fm/episode/25e733d7-351f-435a-8446-5010d8bf9c06.mp3",
-      "pubDate": "Thu, 24 Dec 2026 03:00:00 -0500",
-      "description": "📺 Watch & Subscribe on YouTube\nGet Your Tickets to the Powerful Living Experience LIVE 2027 – Join David and 2,000+ impact-driven creators + get a second ticket FREE: https://powerfullivingexperience.com/ple-live-yt\nEpisode Notes\nMost people think reality is happening to them. But across civilizati",
-      "duration": "25:42"
-    },
-    {
       "show": "Self Improvement Daily",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d0/5c/3e/d05c3e9c-e9a2-69fc-fe68-c3a5f82a71b5/mza_2923601034777639366.jpg/600x600bb.jpg",
       "title": "Expectancy Like Christmas Morning",
@@ -50,6 +90,16 @@
       "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
       "description": "You begin to magnetize everything you want when you start expecting it to happen.\nWas this helpful? If so then you need to check out the 7 Fundamentals Of Self Improvement which features short summaries of the most popular and impactful episodes from the past 8 years.\nTakes only 5 minutes to read th",
       "duration": "00:03:05"
+    },
+    {
+      "show": "A Changed Mind | Mindset That Matters",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c0/4a/9d/c04a9dd1-eeda-2e35-1aac-34461f738ea7/mza_17966210569365645826.jpeg/600x600bb.jpg",
+      "title": "307 The 6 Laws That GOVERN All Reality",
+      "link": "https://davidbayer.com/podcast/episode-307/",
+      "audioUrl": "https://episodes.captivate.fm/episode/25e733d7-351f-435a-8446-5010d8bf9c06.mp3",
+      "pubDate": "Thu, 24 Dec 2026 03:00:00 -0500",
+      "description": "📺 Watch & Subscribe on YouTube\nGet Your Tickets to the Powerful Living Experience LIVE 2027 – Join David and 2,000+ impact-driven creators + get a second ticket FREE: https://powerfullivingexperience.com/ple-live-yt\nEpisode Notes\nMost people think reality is happening to them. But across civilizati",
+      "duration": "25:42"
     },
     {
       "show": "The Mindset Mentor",
@@ -70,6 +120,16 @@
       "pubDate": "Thu, 24 Dec 2026 01:00:00 -0500",
       "description": "Do you go quiet in meetings because you’re worried about how you’ll sound? This week I’m talking with my friend Hadar Shemesh, who helps non-native English speakers speak with clarity, confidence, and freedom, and who has more than a million subscribers on YouTube. You’ll hear why the idea that nati",
       "duration": "21:10"
+    },
+    {
+      "show": "Habits of A Goddess",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/4e/0c/1d4e0c1b-26c2-9571-57b6-f3776768cda7/mza_779608869999243897.jpg/600x600bb.jpg",
+      "title": "My Life Is Beautiful | Romanticize Your Life, Embrace the Present & Receive More",
+      "link": null,
+      "audioUrl": "https://pdst.fm/e/mgln.ai/e/1000/pscrb.fm/rss/p/traffic.megaphone.fm/HABITSOFAGODDESS6172659512.mp3",
+      "pubDate": "Thu, 24 Dec 2026 05:00:00 -0000",
+      "description": "*2027 ⁠VISION BOARD ⁠WORKSHOP: SIGN UP HERE ⁠https://habitofagoddess.com/products/the-2027-vision-board-experience⁠\n\nThank you to our lovely sponsors:\n\n*⁠⁠⁠Weight Watchers⁠⁠⁠: Join Weight Watchers Core Plus today for weight loss support that fits into your life. Go to ⁠⁠⁠https://weightwatchers.com/G",
+      "duration": "1898"
     },
     {
       "show": "MINDSET MAGIC & MANIFESTATION Podcast",
@@ -232,16 +292,6 @@
       "duration": "00:03:00"
     },
     {
-      "show": "The Unfiltered Trainer: Mindset, Health and Real Life",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/21/b9/cb21b9e8-b47c-d04f-0576-4913d87a2cf2/mza_8021457017380520316.jpg/600x600bb.jpg",
-      "title": "Not My Best Year, Not Even Close to My Worst: The Year Nobody Clapped For | Ep.141",
-      "link": "https://podcasters.spotify.com/pod/show/createdbyginamarie/episodes/Not-My-Best-Year--Not-Even-Close-to-My-Worst-The-Year-Nobody-Clapped-For--Ep-141-e3uplkn",
-      "audioUrl": "https://traffic.megaphone.fm/APO4503900850.mp3",
-      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "description": "This was not my best year. It was not even close to my worst. And I am proud of it anyway.\nIt is Christmas week and everyone is posting their year in review. Engagements, promotions, trips, big announcements. But what about the year nobody clapped for? The quiet year where you made the hard choices,",
-      "duration": "00:18:53"
-    },
-    {
       "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
       "title": "#735: Why You Get Quiet Around Certain People (and How to Stop Shrinking Yourself)",
@@ -292,14 +342,14 @@
       "duration": "33:40"
     },
     {
-      "show": "The Cal Newport Show",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/40/d0/7b40d08d-25a5-6536-709e-6ca0990555e5/mza_13561261366512591116.jpg/600x600bb.jpg",
-      "title": "On Warren Buffet and Deep Work",
-      "link": null,
-      "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC7205509853.mp3",
-      "pubDate": "Mon, 21 Dec 2026 11:00:00 -0000",
-      "description": "On Warren Buffet and Deep Work\n\nThe famed investor Warren Buffet recently died at the age of 96. Buffet is often put forward as an exemplar deep work, in that he lived a purposeful simplified and humble life, allowing him to focus intensely on doing one thing very well. But as revealed in the press ",
-      "duration": "5081"
+      "show": "It's About Time | Time Management & Productivity for Work Life & Balance",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/46/20/b5/4620b5da-e98a-b027-7c9d-6151b8300e3f/mza_14276063242722219707.png/600x600bb.jpg",
+      "title": "Pressure or Purpose? A Simple Way to Decide What Deserves Your Time featuring Dr. Julia Myers",
+      "link": "https://abouttimepodcast.com/349",
+      "audioUrl": "https://pdst.fm/e/traffic.libsyn.com/secure/abouttimepodcast/349___Julia_Myers.mp3?dest-id=1672673",
+      "pubDate": "Mon, 21 Dec 2026 11:15:00 +0000",
+      "description": "What would your kids say if someone asked what your family is all about? I sit down with Dr. Julia Myers, founder of Generational Wisdom®, former director of pharmacy and mom of five, to talk about how naming your values makes every decision about your time and money easier. Together, we unpack her ",
+      "duration": "51:02"
     },
     {
       "show": "Habit Stacking Mom | Routines, Consistency, Planning, Overwhelm, Organization, Declutter, Healthy Habits, Balance, Goals, SAH",
@@ -380,16 +430,6 @@
       "pubDate": "Mon, 21 Dec 2026 05:00:00 -0000",
       "description": "*2027 ⁠VISION BOARD ⁠WORKSHOP: SIGN UP HERE ⁠https://habitofagoddess.com/products/the-2027-vision-board-experience⁠\n\nThank you to our lovely sponsors:\n\n*⁠⁠⁠Weight Watchers⁠⁠⁠: Join Weight Watchers Core Plus today for weight loss support that fits into your life. Go to ⁠⁠⁠https://weightwatchers.com/G",
       "duration": "1001"
-    },
-    {
-      "show": "Her Weight Loss Mindset | Lose Weight, Meal Prep, Healthy Habits, and Workouts",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/58/30/9f/58309f3d-0fff-2847-7697-004f8f422387/mza_5886354111025561261.jpg/600x600bb.jpg",
-      "title": "Oh Come Let Us Adore Him!",
-      "link": "https://www.herweightlossmindset.com/framework",
-      "audioUrl": "https://www.buzzsprout.com/2390002/episodes/20243719-oh-come-let-us-adore-him.mp3",
-      "pubDate": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "description": "Isaiah 9: 2-7\nThe people walking in darkness\n    have seen a great light;\non those living in the land of deep darkness\n    a light has dawned.\n3 You have enlarged the nation\n    and increased their joy;\nthey rejoice before you\n    as people rejoice at the harvest,\nas warriors rejoice\n    when dividi",
-      "duration": "665"
     },
     {
       "show": "Self Improvement Daily",
@@ -552,16 +592,6 @@
       "duration": "4199"
     },
     {
-      "show": "The Mindset Mentor",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/3f/5a/c53f5af0-c80f-33d2-d6d9-4b06ce6ef201/mza_13907836517287185196.jpg/600x600bb.jpg",
-      "title": "7 Life Lessons That Changed My Life",
-      "link": "https://www.siriusxm.com",
-      "audioUrl": "https://mgln.ai/e/2/stitcher.simplecastaudio.com/9299aa39-5f7c-4acf-bc53-4fd18b421982/episodes/e17b78d0-c53f-4686-903f-c5fe40c3934f/audio/128/default.mp3?aid=rss_feed&awCollectionId=9299aa39-5f7c-4acf-bc53-4fd18b421982&awEpisodeId=e17b78d0-c53f-4686-903f-c5fe40c3934f&feed=rpKQEwel",
-      "pubDate": "Thu, 17 Dec 2026 08:00:00 +0000",
-      "description": "What are the seven mindset shifts that can completely change your life? \n\nIn this episode, I’m sharing the seven habits that transformed my life, from taking full responsibility and developing a growth mindset to practicing gratitude, letting go of perfectionism, and turning failure into an opportun",
-      "duration": "00:20:18"
-    },
-    {
       "show": "UnF*ck Your Brain: Feminist Self-Help for Everyone",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/27/4a/cd/274acdb2-dd62-b352-c5ec-8bf0eb47e805/mza_11642456530252488083.jpg/600x600bb.jpg",
       "title": "554. Three Money Mindset Lessons from the Feminist Business Mastermind (Classics)",
@@ -702,16 +732,6 @@
       "duration": "53:24"
     },
     {
-      "show": "The Unfiltered Trainer: Mindset, Health and Real Life",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/21/b9/cb21b9e8-b47c-d04f-0576-4913d87a2cf2/mza_8021457017380520316.jpg/600x600bb.jpg",
-      "title": "Everyone Assumes You Are Fine: The Strong One, the Bad Day, and the Workplace That Looks Perfect From the Outside | Ep.140",
-      "link": "https://podcasters.spotify.com/pod/show/createdbyginamarie/episodes/Everyone-Assumes-You-Are-Fine-The-Strong-One--the-Bad-Day--and-the-Workplace-That-Looks-Perfect-From-the-Outside--Ep-140-e3u8qaj",
-      "audioUrl": "https://traffic.megaphone.fm/APO3543543203.mp3",
-      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "description": "Nobody checks on the strong one. But the second the strong one has one bad day, the whole world has something to say about it.\nIf you are the reliable one, the one who shows up, handles it and never complains, people stop asking how you are because they have decided they already know. Then one day y",
-      "duration": "00:20:17"
-    },
-    {
       "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
       "title": "#734: Why Some People Crumble Under Stress and Others Don't",
@@ -772,14 +792,14 @@
       "duration": "1:03:24"
     },
     {
-      "show": "The Cal Newport Show",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/40/d0/7b40d08d-25a5-6536-709e-6ca0990555e5/mza_13561261366512591116.jpg/600x600bb.jpg",
-      "title": "You Are Not a Gadget",
-      "link": null,
-      "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC8602654779.mp3",
-      "pubDate": "Mon, 14 Dec 2026 11:00:00 -0000",
-      "description": "Fifteen years ago the computer scientist and techno-philosopher Jaron Lanier published an eccentric manifesto titled “You Are Not a Gadget.” In it, Lanier laid out a description of what was happening in the world of digital technology that has proven surprisingly prescient. In his manifesto, he also",
-      "duration": "3923"
+      "show": "It's About Time | Time Management & Productivity for Work Life & Balance",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/46/20/b5/4620b5da-e98a-b027-7c9d-6151b8300e3f/mza_14276063242722219707.png/600x600bb.jpg",
+      "title": "How to Expand Your Energy Without Adding More Hours: No Rising and Grinding necessary featuring April Diaz",
+      "link": "https://abouttimepodcast.com/348",
+      "audioUrl": "https://pdst.fm/e/traffic.libsyn.com/secure/abouttimepodcast/348_attempt_2.mp3?dest-id=1672673",
+      "pubDate": "Mon, 14 Dec 2026 11:15:00 +0000",
+      "description": "Do you wake up tired and assume that's just how your day is going to go? I sit down with executive leadership coach April Diaz, founder and CEO of Ezer & Co., to talk about why your energy isn't as limited as you think. Together, we unpack why energy is expandable, not finite, the simple four-part f",
+      "duration": "42:12"
     },
     {
       "show": "Habit Stacking Mom | Routines, Consistency, Planning, Overwhelm, Organization, Declutter, Healthy Habits, Balance, Goals, SAH",
@@ -800,16 +820,6 @@
       "pubDate": "Mon, 14 Dec 2026 03:00:00 -0500",
       "description": "📺 Watch & Subscribe on YouTube\nGet David’s book, A Changed Mind, and claim TWO FREE tickets to the 2027 Powerful Living Experience LIVE ($1,994 value): https://changedmindbook.com/plebookpromo_v1\nEpisode Notes\nIn 2023, a little-known author published a book with no launch and no PR campaign. It spr",
       "duration": "28:37"
-    },
-    {
-      "show": "Self Improvement Daily",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d0/5c/3e/d05c3e9c-e9a2-69fc-fe68-c3a5f82a71b5/mza_2923601034777639366.jpg/600x600bb.jpg",
-      "title": "Behavior Change In A World Of AI",
-      "link": "https://podcasters.spotify.com/pod/show/self-improvement-daily/episodes/Behavior-Change-In-A-World-Of-AI-e3u693b",
-      "audioUrl": "https://anchor.fm/s/471bee4/podcast/play/131326507/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439304536-44100-2-4d344a389f0c08.m4a",
-      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "description": "Like any tool, AI expands human capacity - but for what purpose?\nSign Up For The 12 Days Of AI Christmas! My session is already live!\nhttps://www.12daysofaichristmas.com/12days?affiliate=bford",
-      "duration": "00:03:19"
     },
     {
       "show": "I'm Busy Being Awesome - Sustainable Productivity for ADHD",
@@ -870,16 +880,6 @@
       "pubDate": "Mon, 14 Dec 2026 05:00:00 -0000",
       "description": "Thank you to our lovely sponsors:\n\n*⁠⁠Weight Watchers⁠⁠: Join Weight Watchers Core Plus today for weight loss support that fits into your life. Go to ⁠⁠https://weightwatchers.com/GODDESS⁠⁠\n\n*⁠⁠⁠⁠FABLETICS⁠⁠⁠⁠: Shop now at Fabletics dot com slash HABITS to get 70–80% off everything when you sign up a",
       "duration": "1020"
-    },
-    {
-      "show": "Her Weight Loss Mindset | Lose Weight, Meal Prep, Healthy Habits, and Workouts",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/58/30/9f/58309f3d-0fff-2847-7697-004f8f422387/mza_5886354111025561261.jpg/600x600bb.jpg",
-      "title": "How To Treat This Christmas",
-      "link": "https://www.herweightlossmindset.com/framework",
-      "audioUrl": "https://www.buzzsprout.com/2390002/episodes/20243702-how-to-treat-this-christmas.mp3",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "description": "1 Corinthians 10:31, So whether you eat or drink or whatever you do, do it all for the glory of God.\n1 Corinthians 6:12 “I have the right to do anything,” you say—but not everything is beneficial. “I have the right to do anything”—but I will not be mastered by anything.\n1. Pray\n2. Read the word. One",
-      "duration": "1162"
     },
     {
       "show": "Growth Mindset Psychology: The Science of Self-Improvement",
@@ -970,16 +970,6 @@
       "pubDate": "Thu, 10 Dec 2026 16:00:01 +0000",
       "description": "Motivation Focus Welcome to Motivation Focus, the podcast where every episode is a step closer to unlocking the power of motivation, resilience, and success. Here, we dive into the essentials of building a strong mindset, nurturing personal growth, and harnessing the power of transformation to achie",
       "duration": "664"
-    },
-    {
-      "show": "The Cal Newport Show",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/40/d0/7b40d08d-25a5-6536-709e-6ca0990555e5/mza_13561261366512591116.jpg/600x600bb.jpg",
-      "title": "Students Are Resisting AI. (This Matters.)",
-      "link": null,
-      "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC1942241080.mp3",
-      "pubDate": "Thu, 10 Dec 2026 11:00:00 -0000",
-      "description": "An overlooked storyline of the last six months is the growing movements of college students demanding that their schools force them to take tests without any possibility of consulting AI. They are resisting the sugar-high of cognitive offload that these tools offer to instead do the hard work of bec",
-      "duration": "852"
     },
     {
       "show": "Habit Stacking Mom | Routines, Consistency, Planning, Overwhelm, Organization, Declutter, Healthy Habits, Balance, Goals, SAH",
@@ -1092,16 +1082,6 @@
       "duration": "3286"
     },
     {
-      "show": "Motivation Mindset Podcast",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/b7/f4/e9b7f47e-d60a-eb91-cda7-c176e38d6f99/mza_4491201015480335274.jpg/600x600bb.jpg",
-      "title": "Sadhguru: Transform Yourself with This Powerful Motivational Insight",
-      "link": "https://www.spreaker.com/episode/sadhguru-transform-yourself-with-this-powerful-motivational-insight--67431328",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/67431328/00023.mp3",
-      "pubDate": "Tue, 08 Dec 2026 12:00:01 +0000",
-      "description": "Motivation Focus Welcome to Motivation Focus, the podcast where every episode is a step closer to unlocking the power of motivation, resilience, and success. Here, we dive into the essentials of building a strong mindset, nurturing personal growth, and harnessing the power of transformation to achie",
-      "duration": "681"
-    },
-    {
       "show": "The Midlife Makeover Show | Women Over 40: Menopause, Divorce, Empty Nest, Self-Care & Reinvention",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/69/14/ec/6914ec0d-322f-96e3-1468-f1eb7e206d7f/mza_16717322117106607623.png/600x600bb.jpg",
       "title": "363 🪷 Burnout Isn’t a Personal Failure: Ayurveda, Rest & Daily Rituals for Midlife Women with Radhika Mukhija, Author of Radiant Rituals",
@@ -1110,16 +1090,6 @@
       "pubDate": "Tue, 08 Dec 2026 12:00:00 GMT",
       "description": "Eating well, working out, taking the supplements… and still exhausted? On this episode of The Midlife Makeover Show, Wendy Valentine sits down with Radhika Mukhija, wellness mentor, meditation guide, and author of Radiant Rituals: Ayurvedic and Yogic Wisdom for Deep Self-Care and Inner Strength (Sha",
       "duration": "00:37:38"
-    },
-    {
-      "show": "The Unfiltered Trainer: Mindset, Health and Real Life",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/21/b9/cb21b9e8-b47c-d04f-0576-4913d87a2cf2/mza_8021457017380520316.jpg/600x600bb.jpg",
-      "title": "They Made Her the Villain: The Thrillers That Feel Like Real Life | Unfiltered Bookshelf Review Vol. 7 | Ep.139",
-      "link": "https://podcasters.spotify.com/pod/show/createdbyginamarie/episodes/They-Made-Her-the-Villain-The-Thrillers-That-Feel-Like-Real-Life--Unfiltered-Bookshelf-Review-Vol--7--Ep-139-e3tpcot",
-      "audioUrl": "https://traffic.megaphone.fm/APO7220171642.mp3",
-      "pubDate": "Tue, 08 Dec 2026 10:26:35 GMT",
-      "description": "Nobody gets judged for what they read more than women who read thrillers.\nIn Vol. 7 of the Unfiltered Bookshelf Review, I'm talking about the smirks, the \"wow, dark\" comments, and why so many of us reach for these books. Women don't love thrillers because we're dark. We love them because we've lived",
-      "duration": "00:09:16"
     },
     {
       "show": "The Organized Coach - Productivity, Systems, Time Management, ADHD, Life Coach, Declutter Your Home, Life, and Business",
@@ -1152,16 +1122,6 @@
       "duration": "35:34"
     },
     {
-      "show": "Habits and Hustle",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ba/d2/09/bad209e9-7b0d-66b8-14fe-207a69d9397b/mza_12651442554869510823.jpeg/600x600bb.jpg",
-      "title": "Episode 611: Calum Marsh: The Psychology of Fitness Obsession, Cult-Like Communities, and Human Motivation",
-      "link": "https://d3829676-9c61-43e0-95e2-58f73a231ebb.libsyn.com/episode-611-calum-marsh-the-psychology-of-fitness-obsession-cult-like-communities-and-human-motivation",
-      "audioUrl": "https://traffic.libsyn.com/secure/d3829676-9c61-43e0-95e2-58f73a231ebb/HabitsHustle_-_Calum_Marsh.mp3?dest-id=5495160",
-      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0000",
-      "description": "From CrossFit to HYROX, fitness has become a lifestyle, a social outlet, and even a status symbol. But what makes certain fitness trends turn into global phenomena, and why are people willing to push themselves to their physical limits to feel part of something?\n We dive into this in Habits & Hustle",
-      "duration": "01:30:16"
-    },
-    {
       "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
       "title": "#733: What to Do When You're Sure You Said Something Stupid",
@@ -1170,16 +1130,6 @@
       "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
       "description": "You said something, saw a look on someone's face, and now you're replaying the whole conversation. Why did I say that? Did that sound stupid? Do they think differently of me now?\n In this episode, I'll walk you through what to do in the minutes after a conversation you wish you could redo. You'll le",
       "duration": "23:36"
-    },
-    {
-      "show": "High Performance Mindset | Learn from World-Class Leaders, Consultants, Athletes & Coaches about Mindset",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/c8/1b/9dc81bf6-c958-a503-642e-950a2d6085e6/mza_2206550083010762291.png/600x600bb.jpg",
-      "title": "801: How to Show Up for the People Who Matter Most with Larry Hagner, Fatherhood & Leadership Coach, Bestselling Author, & Podcast Host",
-      "link": "https://thehighperformancemindset.com/801-how-to-show-up-for-the-people-who-matter-most-with-larry-hagner-fatherhood-leadership-coach-bestselling-author-podcast-host",
-      "audioUrl": "https://traffic.libsyn.com/secure/cindrakamphoff/801.mp3?dest-id=285922",
-      "pubDate": "Mon, 07 Dec 2026 17:31:00 +0000",
-      "description": "Larry Hagner is a bestselling author, founder of The Dad Edge, and host of The Dad Edge Podcast, which has surpassed 40 million downloads. His mission is to help men become extraordinary husbands, intentional fathers, and stronger leaders.\n In this episode, Larry joins Dr. Cindra Kamphoff to explore",
-      "duration": "40:21"
     },
     {
       "show": "Girls with Goals",
@@ -1192,14 +1142,14 @@
       "duration": "00:39:38"
     },
     {
-      "show": "The Cal Newport Show",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/40/d0/7b40d08d-25a5-6536-709e-6ca0990555e5/mza_13561261366512591116.jpg/600x600bb.jpg",
-      "title": "The Lost Art of Brainstorming on Paper",
-      "link": null,
-      "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC9607086948.mp3",
-      "pubDate": "Mon, 07 Dec 2026 11:00:00 -0000",
-      "description": "When was the last time you brainstormed about something important using paper and pencil? This used to be a ubiquitous activity, but now more and more people outsource such conversations to LLM-powered chatbots. In this episode, Cal explains why this is a problem, arguing that paper combined with th",
-      "duration": "4026"
+      "show": "It's About Time | Time Management & Productivity for Work Life & Balance",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/46/20/b5/4620b5da-e98a-b027-7c9d-6151b8300e3f/mza_14276063242722219707.png/600x600bb.jpg",
+      "title": "The Hidden Stress Cycle Sabotaging Your Energy and Results: Why Your Nervous System Might Be the Real Time-Management Problem featuring Molly McNamee",
+      "link": "https://abouttimepodcast.com/347",
+      "audioUrl": "https://pdst.fm/e/traffic.libsyn.com/secure/abouttimepodcast/347___Molly_McNamee.mp3?dest-id=1672673",
+      "pubDate": "Mon, 07 Dec 2026 11:15:00 +0000",
+      "description": "Does every week feel like survival mode, no matter how well you plan? I sit down with fitness and hormone health coach Molly McNamee, founder of MFit Workouts, to talk about why your nervous system might be the real reason time management feels so hard. Together, we unpack the signs that stress is a",
+      "duration": "52:29"
     },
     {
       "show": "Diligent Minds",
@@ -1260,26 +1210,6 @@
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "description": "Send us Fan Mail\nDo we need to have all the answers in order to have faith? Is it possible to appreciate the wisdom of different spiritual traditions while maintaining our own beliefs?\nIn the second episode of my three-part series, Exploring Spiritual Freedom, we expand our understanding of spiritua",
       "duration": "741"
-    },
-    {
-      "show": "Habits of A Goddess",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/4e/0c/1d4e0c1b-26c2-9571-57b6-f3776768cda7/mza_779608869999243897.jpg/600x600bb.jpg",
-      "title": "My Best Is Yet to Come Affirmations| HABITS OF A GODDESS ",
-      "link": null,
-      "audioUrl": "https://pdst.fm/e/mgln.ai/e/1000/pscrb.fm/rss/p/traffic.megaphone.fm/HABITSOFAGODDESS6730899991.mp3",
-      "pubDate": "Mon, 07 Dec 2026 05:00:00 -0000",
-      "description": "Thank you to our lovely sponsors:\n\n*⁠⁠Weight Watchers⁠⁠: Join Weight Watchers Core Plus today for weight loss support that fits into your life. Go to ⁠⁠https://weightwatchers.com/GODDESS⁠⁠\n\n*⁠⁠⁠⁠FABLETICS⁠⁠⁠⁠: Shop now at Fabletics dot com slash HABITS to get 70–80% off everything when you sign up a",
-      "duration": "881"
-    },
-    {
-      "show": "Her Weight Loss Mindset | Lose Weight, Meal Prep, Healthy Habits, and Workouts",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/58/30/9f/58309f3d-0fff-2847-7697-004f8f422387/mza_5886354111025561261.jpg/600x600bb.jpg",
-      "title": "Christmas Workouts You'll Actually WANT to Do",
-      "link": "https://www.herweightlossmindset.com/framework",
-      "audioUrl": "https://www.buzzsprout.com/2390002/episodes/20214606-christmas-workouts-you-ll-actually-want-to-do.mp3",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "description": "Proverbs 31:25: “She is clothed with strength and dignity, and she laughs without fear of the future.” \nDECEMBER MOVEMENT PLAN:\n1. Choose Your “Non-Negotiable Minimum” Your minimum is the smallest version of a workout you will always do.\n\n10-minute walk-8-minute strength circuit-12 minutes of Pilate",
-      "duration": "963"
     },
     {
       "show": "Grow Yourself: Personal Development School of Growth",
@@ -1412,16 +1342,6 @@
       "duration": "00:53:47"
     },
     {
-      "show": "The Unfiltered Trainer: Mindset, Health and Real Life",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/21/b9/cb21b9e8-b47c-d04f-0576-4913d87a2cf2/mza_8021457017380520316.jpg/600x600bb.jpg",
-      "title": "What I Know Now. Year 39. | Ep.138",
-      "link": "https://podcasters.spotify.com/pod/show/createdbyginamarie/episodes/What-I-Know-Now--Year-39---Ep-138-e3t57l0",
-      "audioUrl": "https://traffic.megaphone.fm/APO9243108163.mp3",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "description": "I turn 39 the day this episode drops, and I refuse to pretend aging is something to survive.\nThis show started on my birthday in 2023. Three years later, I'm back on my birthday with what I know now that I didn't know at 25: why being nice gets mistaken for permission, what adult bullying really loo",
-      "duration": "00:19:34"
-    },
-    {
       "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
       "title": "#732: What If All the Work You've Done on Yourself Isn't Working? How to Trust Your Personal Growth",
@@ -1452,14 +1372,14 @@
       "duration": "00:43:33"
     },
     {
-      "show": "The Cal Newport Show",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/40/d0/7b40d08d-25a5-6536-709e-6ca0990555e5/mza_13561261366512591116.jpg/600x600bb.jpg",
-      "title": "The Hidden Lesson of the Anthropic IPO",
-      "link": null,
-      "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC3886468085.mp3",
-      "pubDate": "Mon, 30 Nov 2026 11:00:00 -0000",
-      "description": "Anthropic recently went public. A lot of coverage focused on the business elements of this event. But there’s a deeper issue that’s not being discussed enough. In this episode, Cal elaborates on his recent NYT op-ed about this overlooked concern.\nMore from Cal\n\nDownload Cal’s FREE guide to cultivati",
-      "duration": "5165"
+      "show": "It's About Time | Time Management & Productivity for Work Life & Balance",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/46/20/b5/4620b5da-e98a-b027-7c9d-6151b8300e3f/mza_14276063242722219707.png/600x600bb.jpg",
+      "title": "How Menopause Affects Women at Work: And What You Can Do About It featuring Lauren Tetenbaum",
+      "link": "https://abouttimepodcast.com/346",
+      "audioUrl": "https://pdst.fm/e/traffic.libsyn.com/secure/abouttimepodcast/346___Lauren_Tetenbaum.mp3?dest-id=1672673",
+      "pubDate": "Mon, 30 Nov 2026 11:15:00 +0000",
+      "description": "Ever walk into a room and forget why you're there, and wonder if it's the mental load or something more? I sit down with psychotherapist Lauren Tetenbaum, author of Millennial Menopause, to talk about what perimenopause is and why so many of us are in it in our late 30s and early 40s. Together, we u",
+      "duration": "44:20"
     },
     {
       "show": "The Organized Coach - Productivity, Systems, Time Management, ADHD, Life Coach, Declutter Your Home, Life, and Business",
@@ -1552,16 +1472,6 @@
       "duration": "716"
     },
     {
-      "show": "Her Weight Loss Mindset | Lose Weight, Meal Prep, Healthy Habits, and Workouts",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/58/30/9f/58309f3d-0fff-2847-7697-004f8f422387/mza_5886354111025561261.jpg/600x600bb.jpg",
-      "title": " Stop Losing and Gaining the Same 10 Pounds",
-      "link": "https://www.herweightlossmindset.com/framework",
-      "audioUrl": "https://www.buzzsprout.com/2390002/episodes/20145590-stop-losing-and-gaining-the-same-10-pounds.mp3",
-      "pubDate": "Mon, 30 Nov 2026 00:00:00 -0500",
-      "description": "Numbers 20:12 But the Lord said to Moses and Aaron, “Because you did not trust in me enough to honor me as holy in the sight of the Israelites, you will not bring this community into the land I give them.”\nLord forgive us for being selfish and inward focused. Help us to seek out those who are hurtin",
-      "duration": "1004"
-    },
-    {
       "show": "Unfuck Your Life by Laura Herde",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/73/81/d5/7381d5f1-e7a9-3888-2dd6-52673a58d4f3/mza_11494400399223285841.jpg/600x600bb.jpg",
       "title": "Ep 190: The first year of my 30‘s: What worked, what didn't & how my life became better than ever",
@@ -1590,6 +1500,16 @@
       "pubDate": "Wed, 25 Nov 2026 12:30:00 +0000",
       "description": "Mentioned in this episode:\n\nmy Slow Hustle business building mastermind\nthe lifetime membership deal for Prolific (closes at midnight on November 30, 2026!)\n\nEngage in more of my content:\n\nread my personal blog posts\nwatch workflow channel videos\nwatch my monthly videos on books and reading\nread blo",
       "duration": "00:14:47"
+    },
+    {
+      "show": "Mindset Neuroscience Podcast",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/18/ab/c6/18abc66c-c30b-e520-0f58-1f57199c30b2/mza_452476076326467394.jpg/600x600bb.jpg",
+      "title": "The Neuroscience of Thanksgiving: regulation beyond the ritual",
+      "link": "https://stefaniefaye.com/podcast/neuroscience-of-thanksgiving-regulation-beyond-the-ritual/",
+      "audioUrl": "https://media.blubrry.com/mindsetneuroscience/content.blubrry.com/mindsetneuroscience/Science_of_Thanksgiving.mp3",
+      "pubDate": "Wed, 25 Nov 2026 10:14:30 +0000",
+      "description": "Gratitude - and all of its related rituals - can come across as surface level and performative.  But when we can explore it through the lens of neuroscience, we see that it is not just about some frivolous ‘feel-good’ ideas....\nREAD MORE\nThe post The Neuroscience of Thanksgiving: regulation beyond t",
+      "duration": "13:53"
     },
     {
       "show": "The Science of Self | Personal Development Podcast",
@@ -1632,16 +1552,6 @@
       "duration": "24:50"
     },
     {
-      "show": "The Unfiltered Trainer: Mindset, Health and Real Life",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/21/b9/cb21b9e8-b47c-d04f-0576-4913d87a2cf2/mza_8021457017380520316.jpg/600x600bb.jpg",
-      "title": "The Audacity: When People Cannot Compete With You, They Try to Reframe You | Ep.137",
-      "link": "https://podcasters.spotify.com/pod/show/createdbyginamarie/episodes/The-Audacity-When-People-Cannot-Compete-With-You--They-Try-to-Reframe-You--Ep-137-e3stfm6",
-      "audioUrl": "https://traffic.megaphone.fm/APO9699613600.mp3",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "description": "Have you noticed how unhinged people are getting? At work, in your friend group, and all over the internet, strangers and coworkers have loud, fully formed opinions about your life, your work, and your personality. In this episode I name what is happening and why, so you can stop taking it personall",
-      "duration": "00:15:39"
-    },
-    {
       "show": "Unfuck Your Life by Laura Herde",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/73/81/d5/7381d5f1-e7a9-3888-2dd6-52673a58d4f3/mza_11494400399223285841.jpg/600x600bb.jpg",
       "title": "Ep 189: Why you don't need to become more masculine or more feminine - and what you need instead",
@@ -1650,6 +1560,16 @@
       "pubDate": "Tue, 24 Nov 2026 07:42:00 GMT",
       "description": "🔥 OUR BLACK FRIDAY VIP LIST OFFERS ARE LIVE !! NOW !! 🔥\nWant very first access to my exclusive Black Friday offers, special bonuses and limited spots before everyone else?\nJoin the VIP list now and be the first to secure your spot for your desired offer…\n⁠⁠JOIN THE BLACK FRIDAY VIP LIST HERE⁠\n\n\n__",
       "duration": "00:39:58"
+    },
+    {
+      "show": "It's About Time | Time Management & Productivity for Work Life & Balance",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/46/20/b5/4620b5da-e98a-b027-7c9d-6151b8300e3f/mza_14276063242722219707.png/600x600bb.jpg",
+      "title": "Too Overwhelmed to Start? Try This Weird Mindset Trick that Gets You Moving featuring Nir Bashan",
+      "link": "https://abouttimepodcast.com/345",
+      "audioUrl": "https://pdst.fm/e/traffic.libsyn.com/secure/abouttimepodcast/345___Nir_Bashan.mp3?dest-id=1672673",
+      "pubDate": "Mon, 23 Nov 2026 11:15:00 +0000",
+      "description": "Ever feel so overwhelmed you can't even figure out where to start? I sit down with Nir Bashan, keynote speaker, Forbes and Psychology Today writer, and author of The Solution Mindset, who admits he used to be the worst at staying organized. Together, we talk about how he went from stuffing receipts ",
+      "duration": "45:56"
     },
     {
       "show": "The Organized Coach - Productivity, Systems, Time Management, ADHD, Life Coach, Declutter Your Home, Life, and Business",
@@ -1720,16 +1640,6 @@
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "description": "Send us Fan Mail\nWhy do you fall back into old habits when life gets stressful—even after you've decided to make a change?\nIn this episode of Uncovering Your Inner Power, Jill Ripley explores what happens to our good intentions on the days we're tired, hungry, overwhelmed, or simply running low on e",
       "duration": "428"
-    },
-    {
-      "show": "Her Weight Loss Mindset | Lose Weight, Meal Prep, Healthy Habits, and Workouts",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/58/30/9f/58309f3d-0fff-2847-7697-004f8f422387/mza_5886354111025561261.jpg/600x600bb.jpg",
-      "title": "4 Steps to Stay on Track with Your Weight Loss This Thanksgiving",
-      "link": "https://www.herweightlossmindset.com/framework",
-      "audioUrl": "https://www.buzzsprout.com/2390002/episodes/20145573-4-steps-to-stay-on-track-with-your-weight-loss-this-thanksgiving.mp3",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "description": "Psalm 69:30 I will praise God’s name in song and glorify him with thanksgiving\n 4 Tips to Stay on Track:\nStep 1: MOVE. You KNOW you’re going to consume more calories today, more sugar, more things your poor body isn’t actually designed to handle, so get up and do a workout, go for a walk before your",
-      "duration": "638"
     },
     {
       "show": "The Mindset Shift Podcast",
@@ -2000,6 +1910,96 @@
       "pubDate": "Fri, 23 Oct 2026 05:00:00 -0000",
       "description": "Episode Summary\nI discuss every review system you could ever need: Daily, Weekly, Monthly, Quarterly, and Annually.\n.\nShow Notes Page\njeffsanders.com/633x\n.\nLearn More About The 5 AM Miracle\nThe 5 AM Miracle Podcast\n.\nFree Productivity Resources\nTop 10 Productivity Tools eBook\n.\nThe 5 AM Miracle Boo",
       "duration": "00:15:26"
+    },
+    {
+      "show": "I Am Enough: Mastering Self Love Podcast",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/26/45/222645f2-7747-2b21-4a4b-53425b78191c/mza_6924816468613783401.jpg/600x600bb.jpg",
+      "title": "Becoming the Main Character Again ",
+      "link": "https://podcasters.spotify.com/pod/show/iamenoughmsl/episodes/Becoming-the-Main-Character-Again-e3qr5i2",
+      "audioUrl": "https://anchor.fm/s/9fed6be8/podcast/play/127816706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-21%2F434632902-44100-2-67f26f844c4bd.m4a",
+      "pubDate": "Thu, 22 Oct 2026 16:50:00 GMT",
+      "description": "In this episode of I Am Enough: Mastering Self Love Podcast, Charity B. talks about what it really means to become the main character in your own life again. You were never meant to be a side character in your own story. It’s time to get back in the center of it.",
+      "duration": "00:39:31"
+    },
+    {
+      "show": "Self Help, Spirituality & Healing for Today's World",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/fa/1d/03/fa1d0317-bc32-08b0-dedf-938847caa4da/mza_11017127119240392101.jpg/600x600bb.jpg",
+      "title": " It's time to EMBRACE this: You are #imperfectlyperfect and beautiful as you are 🫶💟",
+      "link": "https://audioboom.com/posts/8966249",
+      "audioUrl": "https://audioboom.com/posts/8966249.mp3?modified=1792368195&sid=3632480&source=rss",
+      "pubDate": "Mon, 19 Oct 2026 00:03:00 +0000",
+      "description": "👆⬆️ Please subscribe to my channel 👆⬆️\n✨ Embrace all aspects of yourself, including your Aura ➡️ https://naturalhealer.com.au/product/aura-healing/\nIn this video blog, I talk about the difference between striving for a goal and \"perfection\" - and how your imperfections make you perfect 💟  Read mo",
+      "duration": "367"
+    },
+    {
+      "show": "Self Obsessed",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/67/0f/90/670f90a0-38c6-f3c2-8400-ceae5f4d9c2e/mza_1604654314095525710.jpg/600x600bb.jpg",
+      "title": "GIRL TALK Q&A: boyfriend drama, toxic friends, jealousy & hard truths you need to hear",
+      "link": "https://podcasters.spotify.com/pod/show/selfobsessed/episodes/GIRL-TALK-QA-boyfriend-drama--toxic-friends--jealousy--hard-truths-you-need-to-hear-e3qig81",
+      "audioUrl": "https://traffic.megaphone.fm/APO9478545832.mp3",
+      "pubDate": "Fri, 16 Oct 2026 11:00:00 GMT",
+      "description": "[ad] Text CHECK to 82228 to sign up for CoppaFeel!’s free monthly text reminder service, and they’ll remind you to check your chest every month.\n\n\nORDER MY PRODUCTIVITY JOURNAL\n\n\nit's that time again... GIRL TALK, and this one is juicy! we're getting into all your dilemmas, from messy situationships",
+      "duration": "00:34:09"
+    },
+    {
+      "show": "Full Life Coaching: Personal Growth | Spiritual Growth Podcast",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/aa/1b/58/aa1b5869-1333-4fcf-b302-91e3cbf23d1b/mza_7871745315951702371.jpg/600x600bb.jpg",
+      "title": "Church Hurt and Healing: How to Trust God Again After Spiritual Pain",
+      "link": "https://podcasters.spotify.com/pod/show/zachimboden/episodes/Church-Hurt-and-Healing-How-to-Trust-God-Again-After-Spiritual-Pain-e3qafjg",
+      "audioUrl": "https://anchor.fm/s/10c7aeccc/podcast/play/127269936/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-10%2Fb2c82950-c1a7-333a-4761-448d050f6a20.mp3",
+      "pubDate": "Mon, 12 Oct 2026 07:01:00 GMT",
+      "description": "Have you ever been hurt by the very people you trusted to help you grow in your faith?\nChurch hurt can leave deep wounds. It can affect our relationships, shake our trust in others, and even cause us to question God. But what does healing look like when the place that was supposed to bring you close",
+      "duration": "00:42:51"
+    },
+    {
+      "show": "THE MEN'S SELF HELP PODCAST",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/82/ed/a7/82eda760-bd39-caaa-90ea-8cb4a90c4db8/mza_12838194174987361596.png/600x600bb.jpg",
+      "title": "How To Stop Anticipatory Anxiety and Calm Your Inner C-3PO",
+      "link": "https://guycounselingradio.libsyn.com/have-you-been-living-like-c-3po",
+      "audioUrl": "https://traffic.libsyn.com/secure/guycounselingradio/C3PO_Final_Joel.mp3?dest-id=1351447",
+      "pubDate": "Mon, 12 Oct 2026 07:00:00 +0000",
+      "description": "Ever notice how your brain can take something that might happen and somehow convince you it's probably going to happen?\n In this episode of The Men's Self-Help Podcast, Dr. John explores anticipatory anxiety through one of the galaxy's greatest worriers: C-3PO.\n Whether you're waiting for a text, wo",
+      "duration": "22:34"
+    },
+    {
+      "show": "The 5 AM Miracle: Healthy Productivity for High Achievers",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/43/3a/a0433a6d-1d8f-cb48-ce0f-15c1936ff08f/mza_305409957166923872.jpeg/600x600bb.jpg",
+      "title": "Automate Your Daily Work with Pine AI CEO Stanley Wei",
+      "link": "https://www.jeffsanders.com/633",
+      "audioUrl": "https://rss.art19.com/episodes/f15b951b-a682-4602-8b06-1e17761865b8.mp3?rss_browser=BAhJIg9yc3MtcGFyc2VyBjoGRVQ%3D--42d668516e215326a0c0e36404173d504b339a70",
+      "pubDate": "Mon, 12 Oct 2026 05:00:00 -0000",
+      "description": "Episode Summary\nI speak with Stanley Wei, Founder and CEO of Pine AI, about automating your daily work with easy-to-use AI tools.\n.\nShow Notes Page\njeffsanders.com/633\n.\nLearn More About The 5 AM Miracle\nThe 5 AM Miracle Podcast\n.\nFree Productivity Resources\nTop 10 Productivity Tools eBook\n.\nThe 5 A",
+      "duration": "00:32:56"
+    },
+    {
+      "show": "The 5 AM Miracle: Healthy Productivity for High Achievers",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/43/3a/a0433a6d-1d8f-cb48-ce0f-15c1936ff08f/mza_305409957166923872.jpeg/600x600bb.jpg",
+      "title": "You Can Do More Than You Think You Can: A Lesson in Confidence and Perseverance",
+      "link": "https://www.jeffsanders.com/632",
+      "audioUrl": "https://rss.art19.com/episodes/49f4603b-311d-4634-8964-4157f5b30987.mp3?rss_browser=BAhJIg9yc3MtcGFyc2VyBjoGRVQ%3D--42d668516e215326a0c0e36404173d504b339a70",
+      "pubDate": "Mon, 28 Sep 2026 05:00:00 -0000",
+      "description": "Episode Summary\nI discuss a powerful personal mantra that promises you are stronger than you think you are, and you can do more than you think you can.\n.\nShow Notes Page\njeffsanders.com/632\n.\nLearn More About The 5 AM Miracle\nThe 5 AM Miracle Podcast\n.\nFree Productivity Resources\nTop 10 Productivity",
+      "duration": "00:32:37"
+    },
+    {
+      "show": "Mindset Neuroscience Podcast",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/18/ab/c6/18abc66c-c30b-e520-0f58-1f57199c30b2/mza_452476076326467394.jpg/600x600bb.jpg",
+      "title": "Neuroscience of Critical Hope with Dr. Kari Grain",
+      "link": "https://stefaniefaye.com/podcast/neuroscience-of-critical-hope-with-dr-kari-grain/",
+      "audioUrl": "https://media.blubrry.com/mindsetneuroscience/content.blubrry.com/mindsetneuroscience/Critical_Hope_Mindset_Neuroscience_Podcast.MP3",
+      "pubDate": "Thu, 24 Sep 2026 15:12:49 +0000",
+      "description": "Hope is one of our most extraordinary human capacities. It allows us to sense possibility before we can fully see the path toward it. To imagine that something new can emerge from the conditions we are in now. And perhaps...\nREAD MORE\nThe post Neuroscience of Critical Hope with Dr. Kari Grain appear",
+      "duration": "54:34"
+    },
+    {
+      "show": "Navy SEAL Mindset",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/b1/d6/fdb1d612-7d87-e7e2-0314-674336ffca2d/mza_10198943709402544495.jpg/600x600bb.jpg",
+      "title": "Cut What Holds You Back",
+      "link": null,
+      "audioUrl": "https://www.buzzsprout.com/2205603/episodes/19855985-cut-what-holds-you-back.mp3",
+      "pubDate": "Wed, 23 Sep 2026 14:00:00 -1000",
+      "description": "What if quitting isn’t a weakness — but a necessary part of moving forward?\nIn this episode of Navy SEAL Mindset, William Branum explores the idea of evolving through subtraction: identifying the habits, relationships, commitments, and even business ideas that are slowing you down and having the cou",
+      "duration": "960"
     }
   ]
 }
